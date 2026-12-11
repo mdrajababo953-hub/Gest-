@@ -84,7 +84,7 @@ _NEW_ANDROID_OS = [
     "Android OS 15 / API-35 (AP3A.240905.015.A2)",
 ]
 
-# Warm instance-এ ভার্সন ক্যাশ (সময় বাঁচানোর জন্য)
+# Warm instance-এ ভার্সন ক্শ (সময় বাঁচানোর জন্য)
 _VC_CACHE = None
 _VC_CACHE_TS = 0.0
 
